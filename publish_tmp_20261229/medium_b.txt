@@ -1,0 +1,40 @@
+<p>Zero-stock dropshipping lets you start without buying inventory. But if you list products in your first week without checking margin, shipping, and returns, selling more can leave you with less. Here are the three checks for new sellers, in the order they matter.</p>
+<p>This is a practical summary, not a guarantee of income. Actual terms depend on each marketplace and supplier.</p>
+<h2>1. Margin = price − supply − marketplace fee − shipping</h2>
+<p>Example: sale price 15,900 KRW, supply price 9,900 KRW, 10% marketplace fee (1,590 KRW), and 3,000 KRW shipping paid by the seller. What is left is 1,410 KRW — 8.9% of the sale price.</p>
+<ul>
+<li>Marketplace fees vary by category (roughly 4–10.9% on Coupang Wing). The same product can earn a different margin in a different category.</li>
+<li>If the margin rate is in the single digits (under 10%), hold it for now and fill your listings with products that leave more first.</li>
+<li>VAT is included in the price. Set aside the difference between collected and paid VAT separately.</li>
+</ul>
+<h2>2. Free shipping is baked into the price</h2>
+<ul>
+<li>15,900 KRW with free shipping is a 12,900 KRW product with 3,000 KRW of shipping added. Check whether the margin still holds after subtracting shipping.</li>
+<li>Island and remote areas (Jeju, Ulleungdo, etc.) often carry a surcharge. Check the supplier's policy before listing, and consider area restrictions if the surcharge exceeds the sale price.</li>
+<li>Confirm the supplier's same-day shipping cutoff. If you miss it, the delivery date slips by a day.</li>
+<li>When two orders ship in one box, shipping is paid once. Split shipping per product to see what combined shipments save.</li>
+</ul>
+<h2>3. One return costs about 6,000 KRW in round-trip shipping</h2>
+<ul>
+<li>For a product with a 1,410 KRW margin, one return wipes out the margin of four sales.</li>
+<li>Sell 100 units for 141,000 KRW of margin; five returns cost 30,000 KRW in shipping — 21% of the margin.</li>
+<li>Under Korea's e-commerce consumer protection law (Article 18), return shipping for a simple change of mind is generally borne by the buyer; defective or wrong items are the seller's cost first, recovered from the supplier.</li>
+<li>Record the supplier's return address, return window, and defect criteria before listing. Returning to your own address adds another shipment.</li>
+</ul>
+<h2>First-week checklist</h2>
+<ol>
+<li>Build a margin sheet (price, supply, fee, shipping).</li>
+<li>Check free shipping still leaves a margin after subtracting shipping.</li>
+<li>Check island surcharges and area restrictions.</li>
+<li>Check same-day cutoff and courier.</li>
+<li>Check the return address, window, and defect criteria.</li>
+<li>Keep stock and options in sync to avoid selling out-of-stock items.</li>
+<li>Set your customer-service hours.</li>
+</ol>
+<h2>Q&amp;A</h2>
+<ul>
+<li><strong>Is zero-stock really free?</strong> You do not buy inventory, but fees, shipping, and returns occur with every order. Check them with a margin sheet first.</li>
+<li><strong>Is free shipping required?</strong> It depends on the marketplace. Only offer it if the margin still holds after subtracting shipping.</li>
+<li><strong>Who pays island surcharges?</strong> It depends on the supplier and courier; check before listing and state it on the product page.</li>
+</ul>
+<p>Sellingkok 2.0 is a consignment-shipping platform that collects orders from multiple marketplaces in one screen, places purchase orders with suppliers, and transmits tracking numbers. <a href="https://sellingkok.com">sellingkok.com</a></p>
